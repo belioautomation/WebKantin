@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | WebKantin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/checkout.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍽️</span>
+                <span>Web<span class="logo-highlight">Kantin</span></span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="cart.html" class="nav-link active">Cart</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+
+            <a href="menu.html" class="btn btn-primary nav-order-btn">
+                Order Now
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CHECKOUT -->
+    <main>
+
+        <section class="section-padding checkout-section">
+
+            <div class="container">
+
+                <!-- PAGE HEADING -->
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        FINAL STEP
+                    </span>
+
+                    <h2>Complete Your Order</h2>
+
+                    <p>
+                        Provide your information and review your selected meals.
+                    </p>
+
+                </div>
+
+                <!-- CHECKOUT LAYOUT -->
+                <div class="checkout-layout">
+
+                    <!-- CUSTOMER INFORMATION -->
+                    <section class="checkout-form-container">
+
+                        <div class="checkout-card">
+
+                            <div class="checkout-card-heading">
+
+                                <h3>Customer Information</h3>
+
+                                <p>
+                                    Please provide your contact details.
+                                </p>
+
+                            </div>
+
+                            <!-- CUSTOMER FORM -->
+                            <form id="checkoutForm" novalidate>
+
+                                <!-- FULL NAME -->
+                                <div class="form-group">
+
+                                    <label for="customerName">
+                                        Full Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="customerName"
+                                        name="customerName"
+                                        placeholder="Enter your full name"
+                                        autocomplete="name"
+                                        required
+                                    >
+
+                                    <small
+                                        class="field-error"
+                                        id="customerNameError"
+                                    ></small>
+
+                                </div>
+
+                                <!-- EMAIL ADDRESS -->
+                                <div class="form-group">
+
+                                    <label for="customerEmail">
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="customerEmail"
+                                        name="customerEmail"
+                                        placeholder="example@email.com"
+                                        autocomplete="email"
+                                        required
+                                    >
+
+                                    <small
+                                        class="field-error"
+                                        id="customerEmailError"
+                                    ></small>
+
+                                </div>
+
+                                <!-- CONTACT NUMBER -->
+                                <div class="form-group">
+
+                                    <label for="customerPhone">
+                                        Contact Number
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="customerPhone"
+                                        name="customerPhone"
+                                        placeholder="09XXXXXXXXX"
+                                        autocomplete="tel"
+                                        required
+                                    >
+
+                                    <small
+                                        class="field-error"
+                                        id="customerPhoneError"
+                                    ></small>
+
+                                </div>
+
+                                <!-- ORDER NOTES -->
+                                <div class="form-group">
+
+                                    <label for="orderNotes">
+                                        Order Notes
+                                        <span>(Optional)</span>
+                                    </label>
+
+                                    <textarea
+                                        id="orderNotes"
+                                        name="orderNotes"
+                                        rows="4"
+                                        placeholder="Any special requests?"
+                                    ></textarea>
+
+                                </div>
+
+<!-- PICKUP SCHEDULE -->
+<div class="checkout-schedule-section">
+
+    <div class="checkout-card-heading">
+
+        <h3>Pickup Schedule</h3>
+
+        <p>
+            Choose your preferred date and time to collect your order.
+        </p>
+
+    </div>
+
+    <!-- PICKUP DATE -->
+    <div class="form-group">
+
+        <label for="pickupDate">
+            Pickup Date
+        </label>
+
+        <input
+            type="date"
+            id="pickupDate"
+            name="pickupDate"
+            required
+        >
+
+        <small
+            class="field-error"
+            id="pickupDateError"
+        ></small>
+
+    </div>
+
+<!-- PICKUP TIME -->
+<div class="form-group">
+
+    <label for="pickupTime">
+        Pickup Time
+    </label>
+
+    <select
+        id="pickupTime"
+        name="pickupTime"
+        required
+    >
+        <option value="">Select your pickup time</option>
+        <option value="08:00">8:00 AM</option>
+        <option value="09:00">9:00 AM</option>
+        <option value="10:00">10:00 AM</option>
+        <option value="11:00">11:00 AM</option>
+        <option value="12:00">12:00 PM</option>
+        <option value="13:00">1:00 PM</option>
+        <option value="14:00">2:00 PM</option>
+        <option value="15:00">3:00 PM</option>
+        <option value="16:00">4:00 PM</option>
+        <option value="17:00">5:00 PM</option>
+    </select>
+
+    <small
+        class="field-error"
+        id="pickupTimeError"
+    ></small>
+
+</div>
+
+
+</div>
+
+
+                                <!-- PLACE ORDER BUTTON -->
+                                <button
+                                    type="submit"
+                                    class="btn btn-primary place-order-btn"
+                                    id="placeOrderButton"
+                                >
+                                    Place Order
+                                </button>
+
+                            </form>
+
+                            <!-- FORM VALIDATION MESSAGE -->
+                            <p
+                                id="checkoutFormMessage"
+                                class="checkout-form-message"
+                                role="status"
+                                aria-live="polite"
+                            ></p>
+
+                        </div>
+
+                    </section>
+
+                    <!-- ORDER SUMMARY -->
+                    <aside class="checkout-summary">
+
+                        <div class="checkout-card">
+
+                            <h3>Your Order</h3>
+
+                            <!-- DYNAMIC CART ITEMS -->
+                            <div
+                                class="checkout-items"
+                                id="checkoutItems"
+                            >
+                                <!-- Cart products will be displayed here -->
+                            </div>
+                            <!-- PICKUP SCHEDULE SUMMARY -->
+<div class="checkout-pickup-summary">
+
+    <h4>Pickup Schedule</h4>
+
+    <div class="pickup-summary-row">
+
+        <span>Pickup Date</span>
+
+        <span id="pickupSummaryDate">
+            Not selected
+        </span>
+
+    </div>
+
+    <div class="pickup-summary-row">
+
+        <span>Pickup Time</span>
+
+        <span id="pickupSummaryTime">
+            Not selected
+        </span>
+
+    </div>
+
+</div>
+                            <!-- ORDER TOTALS -->
+                            <div class="checkout-summary-details">
+
+                                <div class="summary-row">
+
+                                    <span>Subtotal</span>
+
+                                    <span id="checkoutSubtotal">
+                                        ₱0.00
+                                    </span>
+
+                                </div>
+
+                                <div class="summary-row summary-total">
+
+                                    <span>Total</span>
+
+                                    <span id="checkoutTotal">
+                                        ₱0.00
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <!-- EDIT CART -->
+                            <a
+                                href="cart.html"
+                                class="edit-cart-link"
+                            >
+                                ← Edit Shopping Cart
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-bottom">
+
+            <p>© 2026 WebKantin. All rights reserved.</p>
+
+            <p>Made for the campus community ❤️</p>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/js/cart-storage.js"></script>
+    <script src="assets/js/checkout.js"></script>
+
+</body>
+
+</html>

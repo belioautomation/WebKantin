@@ -1,0 +1,266 @@
+/* =========================================
+   WEBKANTIN - DARK MODE THEME
+========================================= */
+
+/* DARK THEME COLOR VARIABLES */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --primary: #F47B35;
+    --primary-dark: #FF9252;
+    --secondary: #38291F;
+
+    --background: #171717;
+    --surface: #242424;
+
+    --text-dark: #F5F5F5;
+    --text-muted: #B5B5B5;
+
+    --border: #3A3A3A;
+
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* GLOBAL */
+
+:root[data-theme="dark"] body {
+    background-color: var(--background);
+    color: var(--text-dark);
+}
+
+:root[data-theme="dark"] .header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+:root[data-theme="dark"] .nav-link {
+    color: var(--text-muted);
+}
+
+:root[data-theme="dark"] .nav-link:hover,
+:root[data-theme="dark"] .nav-link.active {
+    color: var(--primary);
+}
+
+/* THEME TOGGLE BUTTON */
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    background-color: var(--surface);
+    color: var(--text-dark);
+
+    font-size: 19px;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: rotate(15deg);
+    border-color: var(--primary);
+}
+
+/* COMMON CARDS AND SURFACES */
+
+:root[data-theme="dark"] .step-card,
+:root[data-theme="dark"] .food-card,
+:root[data-theme="dark"] .floating-card,
+:root[data-theme="dark"] .cart-item,
+:root[data-theme="dark"] .cart-summary,
+:root[data-theme="dark"] .empty-cart,
+:root[data-theme="dark"] .checkout-card,
+:root[data-theme="dark"] .checkout-summary,
+:root[data-theme="dark"] .menu-search,
+:root[data-theme="dark"] .empty-menu {
+    background-color: var(--surface);
+    border-color: var(--border);
+    color: var(--text-dark);
+}
+
+/* COMMON TEXT */
+
+:root[data-theme="dark"] .cart-item-price,
+:root[data-theme="dark"] .summary-total,
+:root[data-theme="dark"] .cart-item-subtotal,
+:root[data-theme="dark"] .cart-item-details h3,
+:root[data-theme="dark"] .section-heading h2,
+:root[data-theme="dark"] .step-card h3,
+:root[data-theme="dark"] .food-card h3 {
+    color: var(--text-dark);
+}
+
+:root[data-theme="dark"] .cart-item-category,
+:root[data-theme="dark"] .summary-row,
+:root[data-theme="dark"] .continue-shopping,
+:root[data-theme="dark"] .cart-item-count,
+:root[data-theme="dark"] .empty-cart p {
+    color: var(--text-muted);
+}
+
+/* CART */
+
+:root[data-theme="dark"] .quantity-control {
+    border-color: var(--border);
+}
+
+:root[data-theme="dark"] .quantity-btn {
+    background-color: #383838;
+    color: var(--text-dark);
+}
+
+:root[data-theme="dark"] .quantity-btn:hover {
+    background-color: #4A4A4A;
+}
+
+:root[data-theme="dark"] .summary-total {
+    border-top-color: var(--border);
+}
+
+/* FORM FIELDS */
+
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] select {
+    background-color: #202020;
+    color: var(--text-dark);
+    border-color: var(--border);
+}
+
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder {
+    color: #999999;
+}
+
+:root[data-theme="dark"] input:focus,
+:root[data-theme="dark"] textarea:focus,
+:root[data-theme="dark"] select:focus {
+    border-color: var(--primary);
+}
+
+/* MENU FILTERS */
+
+:root[data-theme="dark"] .category-btn {
+    background-color: var(--surface);
+    color: var(--text-muted);
+    border-color: var(--border);
+}
+
+:root[data-theme="dark"] .category-btn:hover,
+:root[data-theme="dark"] .category-btn.active {
+    background-color: var(--primary);
+    color: #FFFFFF;
+    border-color: var(--primary);
+}
+
+/* FOOTER */
+
+:root[data-theme="dark"] .footer {
+    background-color: #111111;
+    color: #EEEEEE;
+}
+
+:root[data-theme="dark"] .footer p,
+:root[data-theme="dark"] .footer a {
+    color: #BDBDBD;
+}
+
+/* LIGHT BUTTON CONTRAST */
+
+:root[data-theme="dark"] .btn-light {
+    background-color: #F5F5F5;
+    color: #D96120;
+}
+
+/* RESPONSIVE THEME BUTTON */
+
+@media screen and (max-width: 768px) {
+    .theme-toggle {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+}
+
+/* =========================================
+   HOME PAGE - HOW IT WORKS DARK MODE FIX
+========================================= */
+
+:root[data-theme="dark"] .how-it-works {
+    background-color: var(--background);
+}
+
+:root[data-theme="dark"] .how-it-works .section-heading h2 {
+    color: var(--text-dark);
+}
+
+:root[data-theme="dark"] .how-it-works .section-heading > p {
+    color: var(--text-muted);
+}
+
+
+/* =========================================
+   PHASE 6 - UI ANIMATION IMPROVEMENTS
+========================================= */
+
+/* SMOOTH THEME TRANSITIONS */
+
+body,
+.header,
+.how-it-works,
+.cart-item,
+.cart-summary,
+.empty-cart,
+.checkout-card,
+.checkout-summary,
+input,
+textarea,
+select {
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* PRESERVE CARD HOVER ANIMATIONS */
+
+.step-card,
+.food-card {
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* BUTTON PRESS FEEDBACK */
+
+.btn:active,
+.add-cart-btn:active:not(:disabled) {
+    transform: translateY(0) scale(0.97);
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+

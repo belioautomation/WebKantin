@@ -1,0 +1,299 @@
+
+/* =========================================
+   WEBKANTIN - CHECKOUT PAGE
+========================================= */
+
+/* 1. CHECKOUT SECTION */
+
+.checkout-section {
+    padding: 50px 0 80px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 30px;
+    align-items: start;
+}
+
+/* 2. CHECKOUT CARDS */
+
+.checkout-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    box-shadow: var(--shadow);
+}
+
+.checkout-card-heading {
+    margin-bottom: 28px;
+}
+
+.checkout-card h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.checkout-card-heading p {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+/* 3. FORM ELEMENTS */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.form-group label span {
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+
+    background: var(--background);
+
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--text-dark);
+
+    outline: none;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+
+    box-shadow:
+        0 0 0 3px rgba(244, 123, 53, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #AAAAAA;
+}
+
+/* 4. PLACE ORDER BUTTON */
+
+.place-order-btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-family: inherit;
+}
+
+.place-order-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* 5. ORDER SUMMARY */
+
+.checkout-summary {
+    position: sticky;
+    top: 100px;
+}
+
+.checkout-items {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.checkout-summary-details {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+}
+
+.checkout-summary .summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.checkout-summary .summary-total {
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    margin-top: 18px;
+
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+.edit-cart-link {
+    display: inline-block;
+    margin-top: 15px;
+
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-dark);
+}
+
+.edit-cart-link:hover {
+    text-decoration: underline;
+}
+
+/* 6. RESPONSIVE CHECKOUT */
+
+@media (max-width: 900px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .checkout-section {
+        padding: 35px 0 60px;
+    }
+
+    .checkout-card {
+        padding: 22px 18px;
+    }
+
+}
+
+/* =========================================
+   CHECKOUT - ORDER ITEM STYLING
+========================================= */
+
+.checkout-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.checkout-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.checkout-item-image {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+}
+
+.checkout-item-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--secondary);
+    font-size: 25px;
+}
+
+.checkout-item-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.checkout-item-name {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.checkout-item-meta {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.checkout-item-price {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.checkout-empty {
+    padding: 20px 0;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.checkout-empty a {
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+/* =========================================
+   PHASE 5.3 - FORM VALIDATION
+========================================= */
+
+/* Inline validation error */
+.field-error {
+    display: block;
+    margin-top: 6px;
+    color: #dc2626;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+/* Invalid input border */
+.form-group input.input-error {
+    border-color: #dc2626;
+    outline-color: #dc2626;
+}
+
+/* Checkout form feedback */
+.checkout-form-message {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.checkout-form-message:empty {
+    display: none;
+}
+
+/* Error feedback */
+.checkout-form-message.message-error {
+    color: #dc2626;
+}
+
+/* Success feedback */
+.checkout-form-message.message-success {
+    color: #16a34a;
+}

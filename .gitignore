@@ -1,0 +1,28 @@
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Code Editors
+.vscode/
+.idea/
+
+# Temporary Files
+*.log
+*.tmp
+*.swp
+*~
+
+# Backup Files
+*.backup
+
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Build Output
+dist/
+build/

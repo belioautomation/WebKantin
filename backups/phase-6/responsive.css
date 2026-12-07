@@ -1,0 +1,320 @@
+
+/* =====================================
+   WEBKANTIN - RESPONSIVE STYLESHEET
+===================================== */
+
+
+/* TABLETS */
+
+@media screen and (max-width: 992px) {
+
+    .hero-content {
+        gap: 35px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    .hero-image-card > img {
+        height: 350px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .steps-grid,
+    .food-grid {
+        gap: 18px;
+    }
+
+    .footer-content {
+        gap: 30px;
+    }
+}
+
+
+/* SMALL TABLETS AND LARGE PHONES */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 18px 0;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .nav-order-btn {
+        padding: 10px 17px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-features {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 85%;
+        margin: 0 auto;
+    }
+
+    .hero-image-card > img {
+        height: 380px;
+    }
+
+    .floating-card {
+        left: -20px;
+    }
+
+    .steps-grid,
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* MOBILE PHONES */
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .nav-order-btn {
+        font-size: 12px;
+        padding: 9px 13px;
+    }
+
+    .hero {
+        padding: 55px 0 70px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+        letter-spacing: -1.5px;
+    }
+
+    .hero-text > p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-features {
+        gap: 15px;
+    }
+
+    .feature-item p {
+        font-size: 10px;
+    }
+
+    .hero-image {
+        width: 90%;
+    }
+
+    .hero-image-card > img {
+        height: 270px;
+    }
+
+    .floating-card {
+        left: -15px;
+        bottom: 15px;
+        padding: 12px 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .steps-grid,
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-card {
+        padding: 28px 23px;
+    }
+
+    .food-card > img {
+        height: 230px;
+    }
+
+    .cta-content h2 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* =====================================
+   PHASE 3 - RESPONSIVE MENU
+===================================== */
+
+
+/* TABLET */
+
+@media screen and (max-width: 992px) {
+
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE TABLETS */
+
+@media screen and (max-width: 768px) {
+
+    .menu-hero {
+        padding: 60px 0;
+    }
+
+    .menu-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu-count {
+        align-self: flex-start;
+    }
+
+    .menu-grid {
+        gap: 20px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    .menu-hero {
+        padding: 50px 0;
+    }
+
+    .menu-hero h1 {
+        font-size: 36px;
+    }
+
+    .menu-hero p {
+        font-size: 13px;
+    }
+
+    .menu-top h2 {
+        font-size: 23px;
+    }
+
+    .menu-search {
+        padding: 5px 13px;
+    }
+
+    .menu-search input {
+        font-size: 12px;
+    }
+
+    .category-filters {
+        justify-content: flex-start;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .category-btn {
+        padding: 9px 15px;
+        font-size: 11px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .menu-grid .food-image {
+        height: 230px;
+    }
+
+    .menu-grid .food-card-content {
+        padding: 20px;
+    }
+
+    .food-card-bottom {
+        gap: 8px;
+    }
+
+}
